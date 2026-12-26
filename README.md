@@ -81,9 +81,9 @@ Designed a three-page interactive dashboard connected to the analytical layer, p
 ---
 
 ## 📸 Dashboard Preview
-![Executive Summary](Dashboard%20Images/Executive_Summary.png)
-![Customer & Subscription Analysis](Dashboard%20Images/Customer_Subscription_Analysis.png)
-![Product Usage & Support Analysis](Dashboard%20Images/Product_Usage_Support_Analysis.png)
+![Executive Summary](Executive_Summary.png)
+![Customer & Subscription Analysis](Customer_Subscription_Analysis.png)
+![Product Usage & Support Analysis](Product_Usage_Support_Analysis.png)
 
 ---
 
