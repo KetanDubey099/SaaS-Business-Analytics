@@ -81,9 +81,12 @@ Designed a three-page interactive dashboard connected to the analytical layer, p
 ---
 
 ## 📸 Dashboard Preview
-![Executive Summary](<img width="4100" height="2350" alt="Executive_Summary" src="https://github.com/user-attachments/assets/18987024-e370-4c49-bf5f-db7c22964e25" />)
-![Customer & Subscription Analysis](<img width="4100" height="2350" alt="Customer_Subscription_Analysis" src="https://github.com/user-attachments/assets/04636895-ec84-40e1-a9d1-5954afcd1ad4" />)
-![Product Usage & Support Analysis](<img width="4100" height="2350" alt="Product_Usage_Support_Analysis" src="https://github.com/user-attachments/assets/150337ef-74ee-4e55-9bfe-4712ae7f0579" />)
+ <img width="4100" height="2350" alt="Executive_Summary" src="https://github.com/user-attachments/assets/18987024-e370-4c49-bf5f-db7c22964e25" />
+
+<img width="4100" height="2350" alt="Customer_Subscription_Analysis" src="https://github.com/user-attachments/assets/04636895-ec84-40e1-a9d1-5954afcd1ad4" />
+
+<img width="4100" height="2350" alt="Product_Usage_Support_Analysis" src="https://github.com/user-attachments/assets/150337ef-74ee-4e55-9bfe-4712ae7f0579" />
+
 
 ---
 
